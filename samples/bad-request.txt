@@ -1,0 +1,8 @@
+GET /chat HTTP/1.1\r\n
+Host: server.example.com\r\n
+Upgrade: websocket\r\n
+Connection: keep-alive, Upgrade\r\n
+Sec-WebSocket-Key: AQIDBAUGBwgJCgsMDQ4PEC==\r\n
+Cookie: session=made-up-marker-value\r\n
+Sec-WebSocket-Version: 13\r\n
+\r\n

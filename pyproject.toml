@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ws-frame-check"
+version = "0.1.0"
+description = "Offline RFC 6455 checker for a saved WebSocket handshake and frame stream: accept key, masks, fragments, close codes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["websocket", "rfc6455", "handshake", "frames", "masking", "close-codes", "protocol", "linter"]
+dependencies = []
+
+[project.scripts]
+ws-frame-check = "ws_frame_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ws-frame-check"
+Issues = "https://github.com/bde-labs/ws-frame-check/issues"
+
+[tool.setuptools]
+packages = ["ws_frame_check"]
